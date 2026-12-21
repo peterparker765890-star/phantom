@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#080a0f">
+
+<title>PHANTOM X | Cyber Intelligence</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="brand">
+        <span class="brand-icon">⬡</span>
+        PHANTOM<span class="red">X</span>
+    </div>
+
+    <div class="brand-sub">INTELLIGENCE DIVISION</div>
+
+    <div class="nav-heading">COMMAND</div>
+
+    <button class="nav active" data-page="overview">
+        <span>◈</span> Overview
+    </button>
+
+    <div class="nav-heading">INVESTIGATION</div>
+
+    <button class="nav" data-page="device">
+        <span>▣</span> Device Intelligence
+    </button>
+
+    <button class="nav" data-page="location">
+        <span>⌖</span> Location Intelligence
+    </button>
+
+    <button class="nav" data-page="calls">
+        <span>◉</span> Call Intelligence
+    </button>
+
+    <button class="nav" data-page="apps">
+        <span>▤</span> Application Intelligence
+    </button>
+
+    <button class="nav" data-page="usage">
+        <span>◷</span> Usage Analytics
+    </button>
+
+    <div class="nav-heading">SYSTEM</div>
+
+    <button class="nav" data-page="logs">
+        <span>≡</span> Security Logs
+    </button>
+
+    <div class="sidebar-bottom">
+        <div class="online">
+            <span class="dot"></span>
+            SYSTEM OPERATIONAL
+        </div>
+        <small>PHANTOM X · 2026</small>
+    </div>
+
+</div>
+
+
+<main>
+
+<header>
+
+    <div>
+        <div class="breadcrumb">PHANTOM X / COMMAND</div>
+        <h2 id="pageTitle">Command Centre</h2>
+    </div>
+
+    <div class="header-right">
+        <span class="demo-badge">DEMO ENVIRONMENT</span>
+        <div id="clock">00:00:00</div>
+    </div>
+
+</header>
+
+
+<!-- OVERVIEW -->
+
+<section class="page active" id="overview">
+
+    <div class="hero">
+
+        <div>
+            <span class="eyebrow">MOBILE FORENSICS & RECOVERY</span>
+
+            <h1>Intelligence<br><span>Beyond Limits.</span></h1>
+
+            <p>
+                A centralized platform for authorized
+                mobile security investigation and recovery.
+            </p>
+        </div>
+
+        <div class="hero-symbol">⬡</div>
+
+    </div>
+
+
+    <div class="search-panel">
+
+        <div class="section-label">01 / INVESTIGATION INITIALIZATION</div>
+
+        <h3>REGISTERED DEVICE IDENTIFIER</h3>
+
+        <p>Enter a phone number to open a demonstration investigation.</p>
+
+        <div class="search-row">
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="+91 9876543210"
+                maxlength="16"
+            >
+
+            <button id="initialize">
+                INITIALIZE INVESTIGATION →
+            </button>
+
+        </div>
+
+        <div id="message"></div>
+
+        <small>
+            Demo records are simulated. Phone numbers do not
+            independently reveal device information.
+        </small>
+
+    </div>
+
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <div class="stat-top">
+                <span>DEVICE RECORDS</span>
+                <span>01</span>
+            </div>
+            <h2 id="deviceCount">--</h2>
+            <p>Authorized inventory</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-top">
+                <span>LOCATION</span>
+                <span>02</span>
+            </div>
+            <h2 id="locationStatus">--</h2>
+            <p>Location information</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-top">
+                <span>CALL RECORDS</span>
+                <span>03</span>
+            </div>
+            <h2 id="callCount">--</h2>
+            <p>Sample records</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-top">
+                <span>APPLICATIONS</span>
+                <span>04</span>
+            </div>
+            <h2 id="appCount">--</h2>
+            <p>Sample inventory</p>
+        </div>
+
+    </div>
+
+
+    <div class="panel">
+
+        <div class="panel-heading">
+            <h3>INVESTIGATION ACTIVITY</h3>
+            <span>LIVE INTERFACE</span>
+        </div>
+
+        <div id="activity">
+            <div class="empty">
+                No investigation initialized.
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DEVICE -->
+
+<section class="page" id="device">
+
+    <div class="page-heading">
+        <span class="eyebrow">MODULE 01</span>
+        <h1>Device Intelligence</h1>
+        <p>Authorized device inventory and identification.</p>
+    </div>
+
+    <div class="panel" id="deviceData">
+        <div class="empty">Initialize an investigation first.</div>
+    </div>
+
+</section>
+
+
+<!-- LOCATION -->
+
+<section class="page" id="location">
+
+    <div class="page-heading">
+        <span class="eyebrow">MODULE 02</span>
+        <h1>Location Intelligence</h1>
+        <p>Location records and recovery information.</p>
+    </div>
+
+    <div class="panel">
+
+        <div class="panel-heading">
+            <h3>LOCATION MONITOR</h3>
+            <span>DEMO DATA</span>
+        </div>
+
+        <div class="map-placeholder">
+
+            <div class="map-grid"></div>
+
+            <div class="map-center">
+                <div class="map-pulse">⌖</div>
+                <h3>LOCATION SIMULATION</h3>
+                <p>Actual device GPS is not connected.</p>
+            </div>
+
+        </div>
+
+        <div id="locationData"></div>
+
+    </div>
+
+</section>
+
+
+<!-- CALLS -->
+
+<section class="page" id="calls">
+
+    <div class="page-heading">
+        <span class="eyebrow">MODULE 03</span>
+        <h1>Call Intelligence</h1>
+        <p>Authorized call-history analysis.</p>
+    </div>
+
+    <div class="panel">
+
+        <div class="panel-heading">
+            <h3>CALL HISTORY</h3>
+            <span>SIMULATED RECORDS</span>
+        </div>
+
+        <div id="callData">
+            <div class="empty">No records available.</div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- APPS -->
+
+<section class="page" id="apps">
+
+    <div class="page-heading">
+        <span class="eyebrow">MODULE 04</span>
+        <h1>Application Intelligence</h1>
+        <p>Installed application inventory.</p>
+    </div>
+
+    <div class="panel">
+
+        <div class="panel-heading">
+            <h3>APPLICATION INVENTORY</h3>
+            <span>SAMPLE DATA</span>
+        </div>
+
+        <div id="appData"></div>
+
+    </div>
+
+</section>
+
+
+<!-- USAGE -->
+
+<section class="page" id="usage">
+
+    <div class="page-heading">
+        <span class="eyebrow">MODULE 05</span>
+        <h1>Usage Analytics</h1>
+        <p>Application usage statistics.</p>
+    </div>
+
+    <div class="panel">
+
+        <div class="panel-heading">
+            <h3>DAILY APPLICATION USAGE</h3>
+            <span>SIMULATED DATA</span>
+        </div>
+
+        <div id="usageData"></div>
+
+    </div>
+
+</section>
+
+
+<!-- LOGS -->
+
+<section class="page" id="logs">
+
+    <div class="page-heading">
+        <span class="eyebrow">SYSTEM MODULE</span>
+        <h1>Security Logs</h1>
+        <p>Investigation event records.</p>
+    </div>
+
+    <div class="panel">
+
+        <div id="logsData">
+            <div class="empty">No security events.</div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+    PHANTOM X © 2026 · MOBILE SECURITY INTELLIGENCE
+    <span>DESIGNED FOR DEFENSIVE SECURITY RESEARCH</span>
+</footer>
+
+</main>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
